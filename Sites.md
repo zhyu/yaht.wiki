@@ -1,3 +1,3 @@
 Are you using YAHT? Enter your site here!
 
-- [zhyu Blog](http://zhyu.me)
+- [zhyu's Blog](http://zhyu.me)
